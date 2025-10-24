@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Contador de Postres</string>
+    <string name="dessert_sold">Postres vendidos</string>
+    <string name="total_revenue">Ingreso total</string>
+    <string name="share">Compartir</string>
+    <string name="share_text">He hecho clic en %1$d postres por un total de $%2$d #AndroidContadorDePostres</string>
+    <string name="sharing_not_available">La opción de compartir no está disponible</string>
+</resources>
